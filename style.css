@@ -1,0 +1,232 @@
+.nav1{background-color: #2F302F;}
+.hero{margin: 0;overflow: visible;height: 800px;background-image: url(images/image2.png);background-position: center;background-size: cover;}
+.hero img {width: 100%;height: auto;display: block;object-fit: cover;}
+.hero h1{font-family: 'Pacifico', cursive;text-align: center;padding-top: 250px;color: #FFC200;font-size: 70px; padding-left: 200px;}
+.hero p{text-align: center;color: rgb(218, 219, 218);font-size: 30px;font-weight: 200;padding-left: 170px;line-height: 1.2;font-family: 'Segoe UI', sans-serif;}
+.hero button{background-color: #FFC200;margin-left: 980px;margin-top: 20px;}
+@media (min-width: 1024px) and (max-width: 1440px) {
+    .hero button{margin-left: 500px;}
+}
+@media (max-width: 768px){
+  .hero{height: 60vh;}
+  .hero h1{font-size: 50px;padding-left: 30px; padding-top: 150px;}
+  .hero p{text-align: center;font-size: 16px;padding: 0px 40px;}
+  .hero button{display: block;margin-left: auto;margin-right: auto;}
+}
+
+.best-seller-section {overflow-x: hidden; padding-bottom: 100px;}
+.main-title, .item-title {font-family: 'Pacifico', cursive;}
+.main-title {font-size: 3.5rem;color: #333;margin-bottom: 0.5rem;}
+.item-title {font-size: 2.2rem;color: #444;}
+.food-item {padding: 20px;}
+.food-image {width: 250px;height: 250px;object-fit: cover;border-radius: 50%;border: 5px solid #fff;box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);}
+.animate-item {opacity: 0;transform: translateY(50px);transition: opacity 0.6s ease-out, transform 0.6s ease-out;}
+.animate-item.is-visible {opacity: 1;transform: translateY(0);}
+
+.section1{height: 500px;background-image: url(images/image6.png);background-position: top;background-size:cover;}
+.section1 img{margin-top: 200px;}
+.h1-1{margin-top: 300px;color: #FFC200;font-family: 'Pacifico', cursive;}
+.p1-1{color: #f8f8f8;font-family: 'Segoe UI', sans-serif;font-size: 30px;font-weight: 300;}
+.section1 button{background-color: #FFC200;padding: 10px 40px;}
+.section2{background-image: url(images/image8.png);height: 1000px;margin-top: -5px;}
+.h1-2{font-family: 'Segoe UI', sans-serif;display: flex;justify-content: center;padding-top: 400px;color: #FFC200;}
+.section3{margin-top: -22px;height: 600px;background-image: url(images/image9.png);background-position: bottom;background-size:cover;margin-bottom: 150px;}
+.h1-3{font-family: 'Segoe UI', sans-serif;color: #FFC200;}
+.p1-3{color: #f8f8f8;font-family: 'Segoe UI', sans-serif;font-size: 30px;font-weight: 300;}
+.section3 button{background-color: #FFC200;padding: 10px 40px;}
+@media (max-width:425px) {
+  .section1 img{margin: 0px;}
+  .h1-1,.h1-3{margin-top: 20px;text-align: center;}
+  .p1-1,.p1-3 {font-size: 20px;text-align: center;}
+  .section1 button, .section3 button{display: block;margin-left: auto;margin-right: auto;}
+  .section2{height: 1300px;margin-top: -20px;}
+  .h1-2{padding-top: 200px;}
+}
+@media(min-width: 768px) and (max-width: 991.98px){
+  .h1-2{padding-top: 300px;}
+}
+
+.stats-section {padding: 40px 0px 0px 0px;}
+.stat-card {width: 200px;height: 200px;background-color: #2b2b2b;border: 3px solid white;border-radius: 50%;display: flex;flex-direction: column;justify-content: center;align-items: center;margin: 0 auto;transition: transform 0.3s ease, box-shadow 0.3s ease;}
+.stat-card:hover {transform: translateY(-10px);box-shadow: 0 15px 25px rgba(255, 196, 0, 0.2);}
+.stat-number {font-size: 52px;font-weight: bold;color: #ffc400;}
+.stat-label {font-size: 16px;font-weight: bold;color: white;text-transform: uppercase;letter-spacing: 1px;margin-top: -5px;}
+.scroll-spacer {height: 100vh;display: flex;align-items: center;justify-content: center;font-size: 24px;color: #555;text-align: center;}
+
+.section4{background-image: url(images/image10.png);background-position: center;background-size: cover;background-repeat: no-repeat;height: 800px;position: relative;overflow: hidden;}
+.section4-1 {position: absolute;top: 0;left: 0;width: 100%;height: 100%;background-color: #ffc100;opacity: 0.7;}
+.section4-1 .p2-1{padding-top: 350px;}
+.full-page-container {display: flex;align-items: center;justify-content: center;background-image: url(images/image11.png);background-position: center;background-repeat: no-repeat;background-size: cover;height: 700px;}
+.subscribe-section {text-align: center;padding: 4rem 2rem;}
+.subscribe-title {
+            font-family: 'Leckerli One', cursive;
+            font-size: 4.5rem;
+            color: #343a40;
+        }
+
+        .subscribe-text {
+            color: #6c757d;
+            font-size: 1.1rem;
+            max-width: 73%;
+            margin: 1rem auto 2.5rem;
+        }
+        .form-control.custom-input {
+            padding: 0.8rem 1.2rem;
+            font-size: 1rem;
+            border: 1px solid #dee2e6;
+            border-right: none;
+            border-radius: 0.375rem 0 0 0.375rem;
+        }
+
+        .form-control.custom-input:focus {
+            box-shadow: none;
+            border-color: #ced4da;
+        }
+        
+        .btn.btn-subscribe {
+            background-color: #ffc107;
+            color: #212529;
+            border-color: #ffc107;
+            padding: 0.8rem 1.75rem;
+            font-weight: 500;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+        .btn.btn-subscribe:hover {
+            background-color: #e0a800;
+            border-color: #e0a800;
+        }
+        
+
+
+        :root {
+            --footer-bg: #2d2d2d;
+            --text-color: #b0b0b0;
+            --title-color: #ffffff;
+            --hover-color: #ffffff;
+            --icon-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+        }
+
+        /* बेसिक पेज सेटअप */
+        /* फुटर कंटेनर */
+        .footer {
+            background-color: var(--footer-bg);
+            color: var(--text-color);
+            padding: 60px 0;
+        }
+
+        /* फुटर की सामग्री के लिए कंटेनर */
+        .footer-container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap; /* छोटी स्क्रीन पर रैप करने के लिए */
+        }
+
+        /* फुटर कॉलम */
+        .footer-col {
+            padding: 0 15px;
+            margin-bottom: 30px;
+        }
+
+        .footer-col.about {
+            flex: 2; /* पहले कॉलम को अधिक जगह दें */
+            min-width: 250px; /* रैपिंग के लिए न्यूनतम चौड़ाई */
+        }
+
+        .footer-col.links {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        /* कॉलम शीर्षक */
+        .footer-col h4 {
+            font-size: 16px;
+            color: var(--title-color);
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            position: relative;
+        }
+        
+        /* शीर्षक के नीचे की लाइन */
+        .footer-col h4::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            background-color: var(--title-color);
+            height: 2px;
+            width: 50px;
+        }
+
+        /* पहले कॉलम का टेक्स्ट */
+        .footer-col p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        /* लिंक लिस्ट */
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.3s ease, padding-left 0.3s ease; /* स्मूथ ट्रांजीशन */
+        }
+
+        /* --- लिंक होवर इफेक्ट --- */
+        .footer-col ul li a:hover {
+            color: var(--hover-color);
+            padding-left: 5px; /* होवर पर टेक्स्ट को थोड़ा आगे बढ़ाएं */
+        }
+
+        /* सोशल आइकॉन */
+        .social-links a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            height: 40px;
+            width: 40px;
+            background-color: transparent;
+            border: 1px solid var(--text-color);
+            color: var(--text-color);
+            margin-right: 10px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        /* --- सोशल आइकॉन होवर इफेक्ट --- */
+        .social-links a:hover {
+            color: var(--title-color);
+            border-color: var(--title-color);
+            box-shadow: var(--icon-shadow); /* शैडो इफेक्ट */
+        }
+        
+        /* रिस्पॉन्सिव डिज़ाइन */
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .footer-col h4::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
